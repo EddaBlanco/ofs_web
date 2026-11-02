@@ -30,6 +30,46 @@
         </a>
       </li>
 
+      <!--
+        Al pulsar "Proyectos" se despliegan sus opciones. Así el radiotelescopio
+        queda siempre a la vista dentro del mismo menú.
+      -->
+      <li class="dropdown nav-item" ngbDropdown>
+        <button
+          type="button"
+          class="dropdown-toggle nav-link"
+          id="menu-proyectos"
+          ngbDropdownToggle
+          aria-controls="submenu-proyectos"
+        >
+          Proyectos
+        </button>
+        <div
+          class="dropdown-menu"
+          id="submenu-proyectos"
+          aria-labelledby="menu-proyectos"
+          ngbDropdownMenu
+        >
+          <a
+            class="dropdown-item"
+            routerLink="/pages/proyectos"
+            routerLinkActive="active"
+            [routerLinkActiveOptions]="{ exact: true }"
+            ariaCurrentWhenActive="page"
+          >
+            Todos los proyectos
+          </a>
+          <a
+            class="dropdown-item"
+            routerLink="/pages/proyectos/radiotelescopio"
+            routerLinkActive="active"
+            ariaCurrentWhenActive="page"
+          >
+            Radiotelescopio
+          </a>
+        </div>
+      </li>
+
       <li class="dropdown nav-item" ngbDropdown>
         <button
           type="button"
@@ -61,14 +101,6 @@
             ariaCurrentWhenActive="page"
           >
             Estación meteorológica
-          </a>
-          <a
-            class="dropdown-item"
-            routerLink="/pages/monitorizacion/radiotelescopio"
-            routerLinkActive="active"
-            ariaCurrentWhenActive="page"
-          >
-            Radiotelescopio
           </a>
         </div>
       </li>

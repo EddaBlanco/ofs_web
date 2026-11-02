@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import { RouterModule } from '@angular/router';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { IconDefinition } from '@fortawesome/fontawesome-svg-core';
@@ -27,6 +27,9 @@ interface Proyecto {
   styleUrl: './proyectos.scss'
 })
 export class Proyectos {
+  /** Permite reutilizar el listado en una página con su propia cabecera. */
+  @Input() showHeader = true;
+
   readonly projects: Proyecto[] = [
     {
       title: 'Telescopio',
@@ -43,7 +46,7 @@ export class Proyectos {
       icon: faSatelliteDish,
       accent: '#13d8f5',
       accentSoft: 'rgba(19, 216, 245, 0.16)',
-      route: '/pages/monitorizacion/radiotelescopio',
+      route: '/pages/proyectos/radiotelescopio',
       linkLabel: 'Ver radiotelescopio'
     },
     {

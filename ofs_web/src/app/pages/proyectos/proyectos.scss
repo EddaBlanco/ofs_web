@@ -1,0 +1,35 @@
+.proyectos-page {
+  width: 100%;
+  padding-top: clamp(2rem, 6vw, 4rem);
+}
+
+.proyectos-page-header {
+  width: 100%;
+  padding: 0 clamp(1rem, 4vw, 2rem);
+}
+
+.proyectos-page-inner {
+  max-width: var(--ofs-max-width);
+  margin: 0 auto;
+}
+
+.proyectos-page h1 {
+  margin: 0 0 0.9rem;
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  line-height: 1.15;
+  color: #ffffff;
+}
+
+.proyectos-page-lead {
+  max-width: 720px;
+  margin: 0 0 clamp(1.75rem, 4vw, 2.75rem);
+  font-size: clamp(0.95rem, 0.5vw + 0.85rem, 1.05rem);
+  line-height: 1.75;
+  color: var(--ofs-text-muted);
+}
+
+@media (max-width: 599px) {
+  .proyectos-page {
+    padding-top: 1.75rem;
+  }
+}

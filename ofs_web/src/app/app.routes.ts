@@ -4,6 +4,7 @@ import { Camaras } from './pages/monitorizacion/camaras/camaras';
 import { EstacionMeteorologica } from './pages/monitorizacion/estacion-meteorologica/estacion-meteorologica';
 import { Radiotelescopio } from './pages/monitorizacion/radiotelescopio/radiotelescopio';
 import { Equipamiento } from './pages/equipamiento/equipamiento';
+import { ProyectosPage } from './pages/proyectos/proyectos';
 import { Home } from './components/home/home';
 
 export const routes: Routes = [
@@ -24,9 +25,20 @@ export const routes: Routes = [
     title: 'Estación meteorológica | Observatorio Francisco Sánchez'
   },
   {
-    path: 'pages/monitorizacion/radiotelescopio',
+    path: 'pages/proyectos/radiotelescopio',
     component: Radiotelescopio,
     title: 'Radiotelescopio | Observatorio Francisco Sánchez'
+  },
+  {
+    path: 'pages/proyectos',
+    component: ProyectosPage,
+    title: 'Proyectos | Observatorio Francisco Sánchez'
+  },
+  /* La antigua URL se mantiene accesible mediante redirección permanente */
+  {
+    path: 'pages/monitorizacion/radiotelescopio',
+    redirectTo: '/pages/proyectos/radiotelescopio',
+    pathMatch: 'full'
   },
   {
     path: 'pages/equipamiento',

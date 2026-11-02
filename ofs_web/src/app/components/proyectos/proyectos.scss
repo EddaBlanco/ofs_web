@@ -3,6 +3,11 @@
   padding: clamp(2rem, 6vw, 4rem) clamp(1rem, 4vw, 2rem) clamp(4rem, 9vw, 6rem);
 }
 
+/* Cuando la página aporta su propia cabecera, el listado no repite el espacio superior */
+.projects.projects--compact {
+  padding-top: 0;
+}
+
 .projects-inner {
   max-width: var(--ofs-max-width);
   margin: 0 auto;

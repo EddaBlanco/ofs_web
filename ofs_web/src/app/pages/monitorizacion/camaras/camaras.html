@@ -1,6 +1,57 @@
 <div class="camera-stream-container">
-    <!-- Reemplzar el video de youtube por el url de la camara-->
-	<div class="camera-inner">
-    <img src="/camera/cgi-bin/faststream.jpg" alt="Stream de cámara" />
-	</div>
+  <!--
+    ================================================================
+    CÁMARA EN MANTENIMIENTO
+    ================================================================
+    Cuando la cámara vuelva a funcionar:
+      1. Borra el bloque <div class="camera-offline"> ... </div>.
+      2. Descomenta el bloque del stream real que hay justo debajo.
+
+    No hace falta tocar nada más: los estilos de la cámara siguen activos.
+    ================================================================
+  -->
+
+  <!-- STREAM REAL (comentado temporalmente)
+  <div class="camera-inner">
+    <img src="/camera/cgi-bin/faststream.jpg" alt="Stream de cámara en directo del Observatorio Francisco Sánchez" />
+  </div>
+  -->
+
+  <div class="camera-offline" role="status">
+    <svg
+      class="camera-offline-icon"
+      viewBox="0 0 64 64"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <!-- Persona escribiendo -->
+      <circle cx="18" cy="20" r="5" />
+      <path d="M18 25v13" />
+      <path d="M18 29l10 5" />
+      <path d="M18 38l-5 12" />
+      <path d="M18 38l6 12" />
+      <!-- Mesa -->
+      <path d="M5 52h54" />
+      <!-- Monitor -->
+      <rect x="31" y="22" width="24" height="16" rx="2" />
+      <path d="M43 38v10" />
+      <path d="M37 48h12" />
+      <!-- Código en pantalla -->
+      <path d="M35 27h4" />
+      <path d="M35 31h9" />
+      <path d="M35 35h6" />
+      <!-- Teclado -->
+      <path d="M28 46h16" />
+    </svg>
+    <p class="camera-offline-title">Estamos reparándolo</p>
+    <p class="camera-offline-text">
+      La cámara no está disponible en este momento. Nuestro equipo está trabajando para
+      devolver la emisión en directo lo antes posible.
+    </p>
+  </div>
 </div>

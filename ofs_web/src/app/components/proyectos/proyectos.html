@@ -1,12 +1,20 @@
-<section class="projects" id="proyectos" aria-labelledby="proyectos-title">
+<section
+  class="projects"
+  [class.projects--compact]="!showHeader"
+  id="proyectos"
+  [attr.aria-labelledby]="showHeader ? 'proyectos-title' : null"
+  [attr.aria-label]="showHeader ? null : 'Listado de proyectos'"
+>
   <div class="projects-inner">
-    <p class="section-eyebrow">Nuestro trabajo</p>
-    <h2 id="proyectos-title">Proyectos</h2>
-    <p class="projects-lead">
-     Estas son las líneas de investigación y proyectos que llevamos a cabo en el Observatorio Francisco Sánchez. 
-     Desde la monitorización de cuerpos celestes hasta la divulgación astronómica, 
-     nuestro equipo se dedica a explorar y compartir el conocimiento del universo.
-    </p>
+    @if (showHeader) {
+      <p class="section-eyebrow">Nuestro trabajo</p>
+      <h2 id="proyectos-title">Proyectos</h2>
+      <p class="projects-lead">
+       Estas son las líneas de investigación y proyectos que llevamos a cabo en el Observatorio Francisco Sánchez. 
+       Desde la monitorización de cuerpos celestes hasta la divulgación astronómica, 
+       nuestro equipo se dedica a explorar y compartir el conocimiento del universo.
+      </p>
+    }
 
     <ul class="projects-grid" role="list">
       @for (project of projects; track project.title) {

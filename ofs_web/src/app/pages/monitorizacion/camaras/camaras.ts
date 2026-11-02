@@ -5,6 +5,4 @@ import { Component } from '@angular/core';
   templateUrl: './camaras.html',
   styleUrls: ['./camaras.scss']
 })
-export class Camaras {
-
-}
+export class Camaras {}
