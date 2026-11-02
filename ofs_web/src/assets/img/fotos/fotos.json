@@ -1,20 +1,20 @@
 {
-  "generado": "2026-10-31T14:30:46.834Z",
-  "total": 18,
+  "generado": "2026-11-02T13:20:12.337Z",
+  "total": 24,
   "carpetas": [
     {
       "id": "Cupula",
       "nombre": "Cúpula",
-      "titulo": "Imagenes de la cupula por fuera",
-      "descripcion": "Imagenes de la cupula por fuera",
+      "titulo": "Cupula del observatorio",
+      "descripcion": "Cupula del observatorio",
       "total": 2
     },
     {
       "id": "Observaciones",
       "nombre": "Observaciones",
-      "titulo": "Imagenes de cuando hemos realizado las observaciones",
-      "descripcion": "Imagenes de cuando hemos realizado las observaciones",
-      "total": 6
+      "titulo": "Imagenes de las observaciones",
+      "descripcion": "Imagenes de las observaciones",
+      "total": 5
     },
     {
       "id": "Poster-imdea",
@@ -24,10 +24,17 @@
       "total": 4
     },
     {
+      "id": "Presentacion-rector",
+      "nombre": "Presentacion rector",
+      "titulo": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "descripcion": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "total": 7
+    },
+    {
       "id": "Semana-ciencia-25-26",
       "nombre": "Semana de la Ciencia 25/26",
-      "titulo": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
-      "descripcion": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
+      "titulo": "Semana de la ciencia 2025-2026 exposición a colegios",
+      "descripcion": "Semana de la ciencia 2025-2026 exposición a colegios",
       "total": 6
     }
   ],
@@ -36,65 +43,57 @@
       "src": "assets/img/fotos/Cupula/photo_2020-10-27_10-06-50%20(2).jpg",
       "carpeta": "Cúpula",
       "carpetaId": "Cupula",
-      "titulo": "Imagenes de la cupula por fuera",
-      "descripcion": "Imagenes de la cupula por fuera",
-      "alt": "Imagenes de la cupula por fuera — Cúpula"
+      "titulo": "Cupula del observatorio",
+      "descripcion": "Cupula del observatorio",
+      "alt": "Cupula del observatorio — Cúpula"
     },
     {
       "src": "assets/img/fotos/Cupula/photo_2020-10-27_10-06-52%20(2).jpg",
       "carpeta": "Cúpula",
       "carpetaId": "Cupula",
-      "titulo": "Imagenes de la cupula por fuera",
-      "descripcion": "Imagenes de la cupula por fuera",
-      "alt": "Imagenes de la cupula por fuera — Cúpula"
+      "titulo": "Cupula del observatorio",
+      "descripcion": "Cupula del observatorio",
+      "alt": "Cupula del observatorio — Cúpula"
     },
     {
       "src": "assets/img/fotos/Observaciones/WhatsApp%20Image%202026-10-31%20at%2015.13.32%20(1).jpeg",
       "carpeta": "Observaciones",
       "carpetaId": "Observaciones",
-      "titulo": "Imagenes de cuando hemos realizado las observaciones",
-      "descripcion": "Imagenes de cuando hemos realizado las observaciones",
-      "alt": "Imagenes de cuando hemos realizado las observaciones — Observaciones"
+      "titulo": "Imagenes de las observaciones",
+      "descripcion": "Imagenes de las observaciones",
+      "alt": "Imagenes de las observaciones — Observaciones"
     },
     {
       "src": "assets/img/fotos/Observaciones/WhatsApp%20Image%202026-10-31%20at%2015.13.32%20(2).jpeg",
       "carpeta": "Observaciones",
       "carpetaId": "Observaciones",
-      "titulo": "Imagenes de cuando hemos realizado las observaciones",
-      "descripcion": "Imagenes de cuando hemos realizado las observaciones",
-      "alt": "Imagenes de cuando hemos realizado las observaciones — Observaciones"
+      "titulo": "Imagenes de las observaciones",
+      "descripcion": "Imagenes de las observaciones",
+      "alt": "Imagenes de las observaciones — Observaciones"
     },
     {
       "src": "assets/img/fotos/Observaciones/WhatsApp%20Image%202026-10-31%20at%2015.13.32%20(3).jpeg",
       "carpeta": "Observaciones",
       "carpetaId": "Observaciones",
-      "titulo": "Imagenes de cuando hemos realizado las observaciones",
-      "descripcion": "Imagenes de cuando hemos realizado las observaciones",
-      "alt": "Imagenes de cuando hemos realizado las observaciones — Observaciones"
+      "titulo": "Imagenes de las observaciones",
+      "descripcion": "Imagenes de las observaciones",
+      "alt": "Imagenes de las observaciones — Observaciones"
     },
     {
       "src": "assets/img/fotos/Observaciones/WhatsApp%20Image%202026-10-31%20at%2015.13.32%20(4).jpeg",
       "carpeta": "Observaciones",
       "carpetaId": "Observaciones",
-      "titulo": "Imagenes de cuando hemos realizado las observaciones",
-      "descripcion": "Imagenes de cuando hemos realizado las observaciones",
-      "alt": "Imagenes de cuando hemos realizado las observaciones — Observaciones"
-    },
-    {
-      "src": "assets/img/fotos/Observaciones/WhatsApp%20Image%202026-10-31%20at%2015.13.32.jpeg",
-      "carpeta": "Observaciones",
-      "carpetaId": "Observaciones",
-      "titulo": "Imagenes de cuando hemos realizado las observaciones",
-      "descripcion": "Imagenes de cuando hemos realizado las observaciones",
-      "alt": "Imagenes de cuando hemos realizado las observaciones — Observaciones"
+      "titulo": "Imagenes de las observaciones",
+      "descripcion": "Imagenes de las observaciones",
+      "alt": "Imagenes de las observaciones — Observaciones"
     },
     {
       "src": "assets/img/fotos/Observaciones/WhatsApp%20Image%202026-10-31%20at%2015.13.33.jpeg",
       "carpeta": "Observaciones",
       "carpetaId": "Observaciones",
-      "titulo": "Imagenes de cuando hemos realizado las observaciones",
-      "descripcion": "Imagenes de cuando hemos realizado las observaciones",
-      "alt": "Imagenes de cuando hemos realizado las observaciones — Observaciones"
+      "titulo": "Imagenes de las observaciones",
+      "descripcion": "Imagenes de las observaciones",
+      "alt": "Imagenes de las observaciones — Observaciones"
     },
     {
       "src": "assets/img/fotos/Poster-imdea/WhatsApp%20Imagas1%20at%2015.16.06.jpeg",
@@ -129,52 +128,108 @@
       "alt": "Exposicion de posters de imdea — Póster IMDEA"
     },
     {
+      "src": "assets/img/fotos/Presentacion-rector/55165706041_8aa58c3cbe_o.jpg",
+      "carpeta": "Presentacion rector",
+      "carpetaId": "Presentacion-rector",
+      "titulo": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "descripcion": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "alt": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo. — Presentacion rector"
+    },
+    {
+      "src": "assets/img/fotos/Presentacion-rector/55165706051_43e9c447e1_o.jpg",
+      "carpeta": "Presentacion rector",
+      "carpetaId": "Presentacion-rector",
+      "titulo": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "descripcion": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "alt": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo. — Presentacion rector"
+    },
+    {
+      "src": "assets/img/fotos/Presentacion-rector/55165866653_8684b8d824_o.jpg",
+      "carpeta": "Presentacion rector",
+      "carpetaId": "Presentacion-rector",
+      "titulo": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "descripcion": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "alt": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo. — Presentacion rector"
+    },
+    {
+      "src": "assets/img/fotos/Presentacion-rector/55165866673_be6e057aae_o.jpg",
+      "carpeta": "Presentacion rector",
+      "carpetaId": "Presentacion-rector",
+      "titulo": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "descripcion": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "alt": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo. — Presentacion rector"
+    },
+    {
+      "src": "assets/img/fotos/Presentacion-rector/55165866678_cec48002c5_o.jpg",
+      "carpeta": "Presentacion rector",
+      "carpetaId": "Presentacion-rector",
+      "titulo": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "descripcion": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "alt": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo. — Presentacion rector"
+    },
+    {
+      "src": "assets/img/fotos/Presentacion-rector/55165866683_38eeb13dea_o.jpg",
+      "carpeta": "Presentacion rector",
+      "carpetaId": "Presentacion-rector",
+      "titulo": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "descripcion": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "alt": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo. — Presentacion rector"
+    },
+    {
+      "src": "assets/img/fotos/Presentacion-rector/55165954034_8d6e63bd6f_o.jpg",
+      "carpeta": "Presentacion rector",
+      "carpetaId": "Presentacion-rector",
+      "titulo": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "descripcion": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo.",
+      "alt": "Presentación del observatorio al rector de la UPM, al director de la escuela y a su equipo. — Presentacion rector"
+    },
+    {
       "src": "assets/img/fotos/Semana-ciencia-25-26/WhatsApp%20Image%202025-11-11%20at%2010.56.18%20(4).jpeg",
       "carpeta": "Semana de la Ciencia 25/26",
       "carpetaId": "Semana-ciencia-25-26",
-      "titulo": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
-      "descripcion": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
-      "alt": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios — Semana de la Ciencia 25/26"
+      "titulo": "Semana de la ciencia 2025-2026 exposición a colegios",
+      "descripcion": "Semana de la ciencia 2025-2026 exposición a colegios",
+      "alt": "Semana de la ciencia 2025-2026 exposición a colegios — Semana de la Ciencia 25/26"
     },
     {
       "src": "assets/img/fotos/Semana-ciencia-25-26/WhatsApp%20Image%202025-11-11%20at%2010.56.18%20(5).jpeg",
       "carpeta": "Semana de la Ciencia 25/26",
       "carpetaId": "Semana-ciencia-25-26",
-      "titulo": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
-      "descripcion": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
-      "alt": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios — Semana de la Ciencia 25/26"
+      "titulo": "Semana de la ciencia 2025-2026 exposición a colegios",
+      "descripcion": "Semana de la ciencia 2025-2026 exposición a colegios",
+      "alt": "Semana de la ciencia 2025-2026 exposición a colegios — Semana de la Ciencia 25/26"
     },
     {
       "src": "assets/img/fotos/Semana-ciencia-25-26/WhatsApp%20Image%202025-11-11%20at%2010.56.18.jpeg",
       "carpeta": "Semana de la Ciencia 25/26",
       "carpetaId": "Semana-ciencia-25-26",
-      "titulo": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
-      "descripcion": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
-      "alt": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios — Semana de la Ciencia 25/26"
+      "titulo": "Semana de la ciencia 2025-2026 exposición a colegios",
+      "descripcion": "Semana de la ciencia 2025-2026 exposición a colegios",
+      "alt": "Semana de la ciencia 2025-2026 exposición a colegios — Semana de la Ciencia 25/26"
     },
     {
       "src": "assets/img/fotos/Semana-ciencia-25-26/WhatsApp%20Image%202025-11-11%20at%2010.56.21%20(2).jpeg",
       "carpeta": "Semana de la Ciencia 25/26",
       "carpetaId": "Semana-ciencia-25-26",
-      "titulo": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
-      "descripcion": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
-      "alt": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios — Semana de la Ciencia 25/26"
+      "titulo": "Semana de la ciencia 2025-2026 exposición a colegios",
+      "descripcion": "Semana de la ciencia 2025-2026 exposición a colegios",
+      "alt": "Semana de la ciencia 2025-2026 exposición a colegios — Semana de la Ciencia 25/26"
     },
     {
       "src": "assets/img/fotos/Semana-ciencia-25-26/WhatsApp%20Image%202026-10-31%20at%2015.13.33%20(3).jpeg",
       "carpeta": "Semana de la Ciencia 25/26",
       "carpetaId": "Semana-ciencia-25-26",
-      "titulo": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
-      "descripcion": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
-      "alt": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios — Semana de la Ciencia 25/26"
+      "titulo": "Semana de la ciencia 2025-2026 exposición a colegios",
+      "descripcion": "Semana de la ciencia 2025-2026 exposición a colegios",
+      "alt": "Semana de la ciencia 2025-2026 exposición a colegios — Semana de la Ciencia 25/26"
     },
     {
       "src": "assets/img/fotos/Semana-ciencia-25-26/WhatsApp%20Image%202026-10-31%20at%2015.13.33%20(4).jpeg",
       "carpeta": "Semana de la Ciencia 25/26",
       "carpetaId": "Semana-ciencia-25-26",
-      "titulo": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
-      "descripcion": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios",
-      "alt": "Semana de la ciencia 2025-2026 exposicion de la semana de la ciencia a colegios — Semana de la Ciencia 25/26"
+      "titulo": "Semana de la ciencia 2025-2026 exposición a colegios",
+      "descripcion": "Semana de la ciencia 2025-2026 exposición a colegios",
+      "alt": "Semana de la ciencia 2025-2026 exposición a colegios — Semana de la Ciencia 25/26"
     }
   ]
 }

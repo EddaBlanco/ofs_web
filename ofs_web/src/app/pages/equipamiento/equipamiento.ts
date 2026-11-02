@@ -77,7 +77,7 @@ export class Equipamiento {
         model: 'ZWO ASI 678MC',
         description:
           'Cámara astronómica planetaria en color, sin refrigerar, de última generación.',
-        image: 'assets/img/equipment/ZWO.jfif',
+        image: 'assets/img/equipment/camara-color-zwo-asi-678-mc.jpg',
         type: 'camera',
         properties: [
           { name: 'Resolución', value: '3840 × 2160 píxeles' },
