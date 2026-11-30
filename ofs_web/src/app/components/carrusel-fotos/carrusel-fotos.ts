@@ -167,14 +167,14 @@ export class CarruselFotos {
 
   @HostListener('window:focus')
   alRecuperarFoco(): void {
-    if (Date.now() - this.ultimaCarga > 5000) this.cargarManifest(false);
+    if (Date.now() - this.ultimaCarga > 60_000) this.cargarManifest(false);
   }
 
   private cargarManifest(mostrarCargando = true): void {
     if (mostrarCargando) this.cargando.set(true);
     this.ultimaCarga = Date.now();
 
-    const url = `${this.assetUrl('assets/img/fotos/fotos.json')}?v=${Date.now()}`;
+    const url = this.assetUrl('assets/img/fotos/fotos.json');
 
     this.http
       .get<ManifestFotos>(url)

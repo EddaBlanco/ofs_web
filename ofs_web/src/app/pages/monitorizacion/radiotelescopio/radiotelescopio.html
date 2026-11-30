@@ -1,4 +1,4 @@
-﻿<div class="radiotelescopio-container">
+<div class="radiotelescopio-container">
   <div class="panel-lista">
     <h2>Observaciones disponibles</h2>
 
@@ -76,15 +76,15 @@
         </div>
         <div class="acciones-seleccion">
           <button class="btn-descargar" type="button"
-                  [disabled]="cargandoCsv || !csvDisponible"
+                  [disabled]="cargandoCsv || (!observacionSeleccionada.csv_data && !observacionSeleccionada.csv_url)"
                   (click)="descargarCSV(observacionSeleccionada)">
             Descargar CSV
           </button>
           <span class="info-descarga" *ngIf="cargandoCsv">
             Cargando CSV... espere un momento.
           </span>
-          <span class="info-descarga" *ngIf="!cargandoCsv && !csvDisponible">
-            El CSV aún no está listo. Selecciona otra observación o espera.
+          <span class="info-descarga" *ngIf="!cargandoCsv && !csvDisponible && !observacionSeleccionada.csv_url">
+            El CSV no está disponible para esta observación.
           </span>
         </div>
       </div>
