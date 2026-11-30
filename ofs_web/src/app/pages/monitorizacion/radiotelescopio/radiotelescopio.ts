@@ -24,6 +24,8 @@ export class Radiotelescopio implements OnInit, AfterViewInit, OnDestroy {
   
   // Datos del espectro
   datosEspectro: Array<{ frecuencia: number; intensidad: number }> = [];
+  private espectroBounds = { minX: 0, maxX: 1, minY: 0, maxY: 1, rangeX: 1, rangeY: 1 };
+  private rafDrawId: number | null = null;
   picoInfo: { frecuencia: number; intensidad: number } | null = null;
   hoverInfo: { frecuencia: number; intensidad: number } | null = null;
   puntoSeleccionado: { frecuencia: number; intensidad: number } | null = null;
@@ -181,7 +183,7 @@ export class Radiotelescopio implements OnInit, AfterViewInit, OnDestroy {
       next: (fullObs) => {
         this.observacionSeleccionada = fullObs;
         this.cargandoCsv = false;
-        this.csvDisponible = !!fullObs.csv_data;
+        this.csvDisponible = !!(fullObs.csv_data || fullObs.csv_url);
         if (fullObs.csv_data) {
           const csvData = fullObs.csv_data;
           setTimeout(() => this.procesarCSV(csvData), 0);
@@ -190,7 +192,8 @@ export class Radiotelescopio implements OnInit, AfterViewInit, OnDestroy {
       error: (err) => {
         console.error('Error cargando CSV:', err);
         this.cargandoCsv = false;
-        this.csvDisponible = false;
+        // Aún así marcamos disponible si hay URL directa
+        this.csvDisponible = !!obs.csv_url;
       }
     });
   }
@@ -214,6 +217,7 @@ export class Radiotelescopio implements OnInit, AfterViewInit, OnDestroy {
     }
     
     this.datosEspectro = datosTemp;
+    this.calcularLimitesEspectro(datosTemp);
     
     // Encontrar pico
     this.picoInfo = this.encontrarPico(datosTemp);
@@ -244,6 +248,42 @@ export class Radiotelescopio implements OnInit, AfterViewInit, OnDestroy {
     return { frecuencia: freqMax, intensidad: maxIntensidad };
   }
   
+  private calcularLimitesEspectro(datos: Array<{ frecuencia: number; intensidad: number }>) {
+    if (datos.length === 0) {
+      this.espectroBounds = { minX: 0, maxX: 1, minY: 0, maxY: 1, rangeX: 1, rangeY: 1 };
+      return;
+    }
+
+    let minX = Infinity;
+    let maxX = -Infinity;
+    let maxInt = -Infinity;
+
+    for (const p of datos) {
+      if (p.frecuencia < minX) minX = p.frecuencia;
+      if (p.frecuencia > maxX) maxX = p.frecuencia;
+      if (p.intensidad > maxInt) maxInt = p.intensidad;
+    }
+
+    const minY = 0;
+    const maxY = maxInt * 1.1;
+    this.espectroBounds = {
+      minX,
+      maxX,
+      minY,
+      maxY,
+      rangeX: maxX - minX || 1,
+      rangeY: maxY - minY || 1
+    };
+  }
+
+  private programarDibujo() {
+    if (this.rafDrawId !== null) return;
+    this.rafDrawId = requestAnimationFrame(() => {
+      this.rafDrawId = null;
+      this.dibujarGrafico();
+    });
+  }
+
   // ==================== GRÁFICA ====================
   
   dibujarGrafico() {
@@ -278,14 +318,7 @@ export class Radiotelescopio implements OnInit, AfterViewInit, OnDestroy {
     const plotWidth = width - padding.left - padding.right;
     const plotHeight = height - padding.top - padding.bottom;
     
-    const freqs = this.datosEspectro.map(p => p.frecuencia);
-    const ints = this.datosEspectro.map(p => p.intensidad);
-    const minX = Math.min(...freqs);
-    const maxX = Math.max(...freqs);
-    const minY = 0;
-    const maxY = Math.max(...ints) * 1.1;
-    const rangeX = maxX - minX || 1;
-    const rangeY = maxY - minY || 1;
+    const { minX, minY, maxY, rangeX, rangeY } = this.espectroBounds;
     
     // Fondo
     ctx.fillStyle = '#0a0a0f';
@@ -438,14 +471,11 @@ export class Radiotelescopio implements OnInit, AfterViewInit, OnDestroy {
     
     if (x < padding.left || x > width - padding.right) {
       this.hoverInfo = null;
-      this.dibujarGrafico();
+      this.programarDibujo();
       return;
     }
     
-    const freqs = this.datosEspectro.map(p => p.frecuencia);
-    const minX = Math.min(...freqs);
-    const maxX = Math.max(...freqs);
-    const rangeX = maxX - minX || 1;
+    const { minX, rangeX } = this.espectroBounds;
     
     const targetFreq = minX + ((x - padding.left) / plotWidth) * rangeX;
     let closest = this.datosEspectro[0];
@@ -461,11 +491,10 @@ export class Radiotelescopio implements OnInit, AfterViewInit, OnDestroy {
     
     if (Math.abs(closest.frecuencia - targetFreq) < (rangeX / plotWidth) * 20) {
       this.hoverInfo = { frecuencia: closest.frecuencia, intensidad: closest.intensidad };
-      this.dibujarGrafico();
     } else {
       this.hoverInfo = null;
-      this.dibujarGrafico();
     }
+    this.programarDibujo();
   }
   
   onCanvasMouseLeave() {
@@ -498,10 +527,7 @@ export class Radiotelescopio implements OnInit, AfterViewInit, OnDestroy {
       return;
     }
     
-    const freqs = this.datosEspectro.map(p => p.frecuencia);
-    const minX = Math.min(...freqs);
-    const maxX = Math.max(...freqs);
-    const rangeX = maxX - minX || 1;
+    const { minX, rangeX } = this.espectroBounds;
     
     const targetFreq = minX + ((x - padding.left) / plotWidth) * rangeX;
     let closest = this.datosEspectro[0];
@@ -583,15 +609,25 @@ export class Radiotelescopio implements OnInit, AfterViewInit, OnDestroy {
   // ==================== UTILIDADES ====================
   
   descargarCSV(obs: Observacion) {
-    if (!obs.csv_data) return;
-    
-    const blob = new Blob([obs.csv_data], { type: 'text/csv' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `${obs.fecha}_${obs.localizacion}.csv`;
-    a.click();
-    URL.revokeObjectURL(url);
+    if (obs.csv_data) {
+      // El CSV ya está en memoria: descarga directa
+      const blob = new Blob([obs.csv_data], { type: 'text/csv' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${obs.fecha}_${obs.localizacion}.csv`;
+      a.click();
+      URL.revokeObjectURL(url);
+      return;
+    }
+
+    // El CSV no se ha cargado todavía (p.ej. auto-selección sin esperar): lo descargamos directamente
+    if (obs.csv_url) {
+      const a = document.createElement('a');
+      a.href = obs.csv_url;
+      a.download = `${obs.fecha}_${obs.localizacion}.csv`;
+      a.click();
+    }
   }
   
   getIconoOrden(tipo: 'fecha' | 'localizacion' | 'pico'): string {
@@ -601,5 +637,9 @@ export class Radiotelescopio implements OnInit, AfterViewInit, OnDestroy {
 
   ngOnDestroy() {
     this.csvSubscription?.unsubscribe();
+    if (this.rafDrawId !== null) {
+      cancelAnimationFrame(this.rafDrawId);
+      this.rafDrawId = null;
+    }
   }
 }
